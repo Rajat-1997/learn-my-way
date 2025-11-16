@@ -1,0 +1,44 @@
+{
+    "development": {
+      "postgres": {
+        "db": {
+          "host": "localhost",
+          "user": "rajatkumar",
+          "pass": "password",
+          "name": "learn_my_way",
+          "port": 5432,
+          "erase_data": true
+        }
+      },
+      "redis": {
+        "host": "localhost",
+        "port": 6379,
+        "password": "password"
+      },
+      "mongodb": {
+        "uri": "mongodb://localhost:27017/learn_my_way"
+      },
+      "server": {
+        "port": 8000
+      }
+    },
+    "production": {
+      "postgres": {
+        "db": {
+          "host": "prod-db-host",
+          "user": "prod-user",
+          "pass": "prod-password",
+          "name": "your_prod_db_name",
+          "port": 5432,
+          "erase_data": false
+        }
+      },
+      "mongodb": {
+        "uri": "mongodb://prod-mongo-host:27017/your_prod_mongo_db"
+      },
+      "server": {
+        "port": 80
+      }
+    }
+  }
+  
